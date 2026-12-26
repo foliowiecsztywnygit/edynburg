@@ -126,6 +126,33 @@ export const Footer: React.FC<FooterProps> = ({ lang }) => {
           </div>
         </div>
 
+        <div
+          style={{
+            marginTop: '14px',
+            paddingTop: '12px',
+            borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+            textAlign: 'center',
+            fontSize: '0.78rem',
+            color: 'rgba(255, 255, 255, 0.5)',
+          }}
+        >
+          {lang === 'pl'
+            ? 'Strona i system rezerwacji: '
+            : lang === 'de'
+              ? 'Website & Buchungssystem: '
+              : lang === 'fr'
+                ? 'Site web et réservation : '
+                : 'Website & booking system: '}
+          <a
+            href="https://brosystems.pl"
+            target="_blank"
+            rel="noopener"
+            style={{ color: 'rgba(255, 255, 255, 0.72)', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+          >
+            BroSystems
+          </a>
+        </div>
+
       </div>
     </footer>
   );
